@@ -1,0 +1,13 @@
+{
+  "brief": "Food for Thought 2.0. What should Swiggy build next for India's college students? Use the PDF deck for the 70-point business case and the walkthrough for the 30-point demonstration. These internal subweights are a proposal. Flag missing campus validation, a deck over five pages, inaccessible material or an unrelated idea for jury review. Accept simulated and functional prototypes equally. Flag any missing, ambiguous or inappropriate assessment of Swiggy MCP relevance for human review. Evaluate the use of Swiggy MCP wherever relevant. Never infer a live integration from UI alone. Do not require an optional URL. Flag contradictions with both locations and never reject automatically.",
+  "criteria": {
+    "insight": [18, "Campus insight", "Is there campus-level primary validation and a specific unmet need that influenced the design?"],
+    "solution": [15, "Solution and ecosystem fit", "Why Swiggy, what is the mechanism and what value does it add for students?"],
+    "journey": [10, "Proposed journey", "Does the case explain a plausible end-to-end journey for affected users or partners?"],
+    "impact": [12, "Business impact", "Is there a measurable outcome with transparent assumptions and credible economics?"],
+    "execution": [15, "Pilot and scale", "Are costs, dependencies, risks, pilot scope, success metrics and a path to scale addressed?"],
+    "fit": [10, "Demo alignment", "Does the walkthrough address the deck's specific user need? Cite both slide and video timestamp."],
+    "flow": [12, "Demonstrated journey", "Does the walkthrough show the main journey through to the intended result? Cite timestamps."],
+    "feasibility": [8, "Prototype feasibility and MCP", "Does the demonstrated experience plausibly deliver the core idea? Assess relevant Swiggy MCP usage and distinguish simulated from verified. Where MCP is irrelevant, evaluate feasibility alone without penalty."]
+  }
+}

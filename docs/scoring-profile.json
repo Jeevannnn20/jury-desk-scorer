@@ -1,0 +1,15 @@
+{
+  "method": "anchored-evidence-v2",
+  "model": "qwen3:1.7b",
+  "context": 8192,
+  "gpuLayers": 99,
+  "temperature": 0,
+  "businessWeight": 70,
+  "prototypeWeight": 30,
+  "coreFilesSHA256": {
+    "local-scoring.mjs": "3eb4b378e328813c3e5b0836230b9d7f4780eba02ca2dd2f881e80be832c1c7e",
+    "ollama.mjs": "6d1c07bd08d33e4403323ac2f0168cf581b33dabd77ee37250508f41c2bc5d46",
+    "browser.mjs": "97add8abba1ea19647d2894aed679ee8efc20a738f626da1a85248e3e7c40554",
+    "rubric.json": "5212ecb17b93e8463c5f19e1148b2f876c994fde5c6019207740001733afc88d"
+  }
+}

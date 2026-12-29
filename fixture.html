@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><style>
+body{margin:0;background:#f6f4eb;color:#193736;font:18px system-ui}main{width:80%;margin:42px auto}b{color:#0a6c51}h1{font:46px Georgia;margin:20px 0 0}button{border:1px solid #336052;padding:13px 24px;background:white;color:#164f3f;font:600 17px system-ui;border-radius:24px;margin-right:9px}button.active{background:#145845;color:white}section{margin-top:24px}article{display:flex;justify-content:space-between;background:white;border:1px solid #dfdfd2;margin-top:8px;padding:18px;border-radius:12px}footer{margin-top:16px;font-size:14px}</style>
+<main><b>HOSTEL KITCHEN &nbsp; / &nbsp; SAMPLE ONLY</b><h1>Lunch on campus</h1><p>Set your maximum price per meal.</p>
+<button onclick="choose(this,150)">₹150</button><button onclick="choose(this,200)">₹200</button>
+<section>Pick a budget to see lunch options.</section><footer>Delivery fee ₹20 per order</footer></main>
+<script>
+function choose(btn,cap){for(const b of document.querySelectorAll('button'))b.className='';btn.className='active'
+document.querySelector('section').innerHTML=[['Dal rice',110],['Veg thali',145],['Paneer bowl',180]].filter(([n,p])=>p<=cap).map(([n,p])=>'<article>'+n+'<b>₹'+p+'</b></article>').join('')}
+</script>
